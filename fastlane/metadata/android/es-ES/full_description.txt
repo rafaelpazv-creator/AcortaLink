@@ -1,0 +1,1 @@
+Crea enlaces cortos mediante is.gd con un alias de 5 a 30 caracteres. Copia y comparte el resultado desde una interfaz nativa Android. Requiere Internet. La URL y el alias se envían a is.gd y el enlace creado es público. Sin anuncios ni analítica integrada.

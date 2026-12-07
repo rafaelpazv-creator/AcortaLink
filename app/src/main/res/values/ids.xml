@@ -1,0 +1,4 @@
+<resources>
+    <item name="destination" type="id"/>
+    <item name="alias" type="id"/>
+</resources>

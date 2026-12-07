@@ -1,0 +1,1 @@
+Shorten links with a custom alias

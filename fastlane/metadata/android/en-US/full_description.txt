@@ -1,0 +1,1 @@
+Create short links through is.gd using a custom 5–30 character alias. Copy and share the result from a native Android interface. Internet access is required. The destination URL and alias are sent to is.gd and the resulting link is public. No bundled ads or analytics.
